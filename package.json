@@ -1,0 +1,14 @@
+{
+  "name": "cricketbuzz",
+  "private": true,
+  "version": "0.1.0",
+  "description": "CricketBuzz - Live Cricket Score & Match Management Platform (MERN)",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:backend": "npm --prefix backend test",
+    "services:up": "docker compose up -d",
+    "services:down": "docker compose down"
+  }
+}

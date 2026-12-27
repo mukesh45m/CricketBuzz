@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@theme {
+  --color-navy-950: #080B0B;
+  --color-navy-900: #0B100D;
+  --color-navy-850: #0E1511;
+  --color-navy-800: #121A17;
+  --color-navy-700: #1E2B23;
+  --color-navy-600: #2A3B30;
+
+  --color-accent-400: #39F59A;
+  --color-accent-500: #00E676;
+  --color-accent-600: #00C464;
+
+  --color-live: #EF4444;
+  --color-warn: #F59E0B;
+  --color-info: #00E676;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
